@@ -200,3 +200,7 @@ h3 { font-size: 1.1rem; margin-bottom: 8px; }
 .dash.rev { grid-template-columns: 1fr 1.35fr; }
 .dash.rev .dash-img { order: 2; }
 @media (max-width: 900px) { .dash.rev { grid-template-columns: 1fr; } .dash.rev .dash-img { order: 0; } }
+.card.more { grid-column: 1 / -1; flex-direction: row; justify-content: space-between; align-items: center; text-align: left; gap: 24px; }
+.card.more h3 { margin: 0; white-space: nowrap; }
+.card.more p { margin: 0; flex: 1; }
+@media (max-width: 640px) { .card.more { flex-direction: column; text-align: center; } }
