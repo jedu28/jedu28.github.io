@@ -188,7 +188,7 @@ h3 { font-size: 1.1rem; margin-bottom: 8px; }
 .dash-img img { width: 100%; display: block; transition: transform .4s; }
 .dash-img:hover img { transform: scale(1.03); }
 .live {
-  position: absolute; top: 12px; left: 12px; font-size: .72rem; color: #4ade80;
+  position: absolute; top: 12px; right: 12px; font-size: .72rem; color: #4ade80;
   background: rgba(10, 10, 10, .8); padding: 4px 10px; border-radius: 999px;
 }
 .dash-text h3 { font-size: 1.35rem; margin: 8px 0 10px; }
@@ -196,3 +196,7 @@ h3 { font-size: 1.1rem; margin-bottom: 8px; }
 .dash-text .cta { margin-top: 22px; }
 .note { font-size: .8rem !important; margin-top: 12px; }
 @media (max-width: 900px) { .dash { grid-template-columns: 1fr; } }
+.dash + .dash { margin-top: 24px; }
+.dash.rev { grid-template-columns: 1fr 1.35fr; }
+.dash.rev .dash-img { order: 2; }
+@media (max-width: 900px) { .dash.rev { grid-template-columns: 1fr; } .dash.rev .dash-img { order: 0; } }
